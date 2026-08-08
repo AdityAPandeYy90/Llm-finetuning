@@ -1,0 +1,22 @@
+# Core ML and LLM libraries
+torch>=2.2.0
+transformers>=4.45.0
+peft>=0.12.0
+trl>=0.15.1
+datasets>=2.20.0
+accelerate>=0.33.0
+bitsandbytes>=0.43.0
+
+# Evaluation and Utilities
+matplotlib>=3.8.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+tqdm>=4.66.0
+jinja2>=3.1.0
+sentencepiece>=0.2.0
+protobuf>=5.26.0
+
+# Note: Unsloth installation varies based on PyTorch version and hardware.
+# Standard installation for CUDA 12.1 + PyTorch 2.4/2.5 is:
+# pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
